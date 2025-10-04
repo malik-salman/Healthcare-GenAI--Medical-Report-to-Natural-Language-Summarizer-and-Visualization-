@@ -1,0 +1,5 @@
+.env
+dataset/
+GenAIvenv/
+demo1.py
+output/

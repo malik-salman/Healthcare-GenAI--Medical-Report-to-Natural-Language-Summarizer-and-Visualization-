@@ -1,0 +1,12 @@
+python-dotenv
+pandas
+matplotlib
+seaborn
+plotly
+streamlit
+langchain
+langchain-google-genai
+langgraph
+numpy
+scikit-learn
+pillow
